@@ -1,0 +1,32 @@
+[
+    {
+        "nome": "Maria José Cutrim",
+        "cpf": "123.456.789-00",
+        "idade": 42,
+        "telefone": "(98) 98812-3456",
+        "bairro": "Cohama",
+        "unidade": "Super Clínica - Cohama",
+        "especialidade": "Cardiologia",
+        "convenio": "SUS / Cartão Nacional"
+    },
+    {
+        "nome": "Carlos Eduardo Lindoso",
+        "cpf": "234.567.890-11",
+        "idade": 28,
+        "telefone": "(98) 99123-4567",
+        "bairro": "Renascença",
+        "unidade": "Super Clínica - Centro",
+        "especialidade": "Ortopedia",
+        "convenio": "Particular"
+    },
+    {
+        "nome": "Raimunda Nonata Sousa",
+        "cpf": "345.678.901-22",
+        "idade": 67,
+        "telefone": "(98) 98456-7890",
+        "bairro": "Cidade Operária",
+        "unidade": "Super Clínica - Cohama",
+        "especialidade": "Clínica Médica",
+        "convenio": "Plano Saúde MA"
+    }
+]
